@@ -1,0 +1,12 @@
+Commands:
+docker ps -a --filter "name=cs454-p3"
+docker network ls --filter "name=cs454-p3"
+docker volume ls --filter "name=cs454-p3"
+
+Output:
+=== CONTAINERS ===
+CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES
+=== NETWORKS ===
+NETWORK ID   NAME      DRIVER    SCOPE
+=== VOLUMES ===
+DRIVER    VOLUME NAME

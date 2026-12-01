@@ -1,0 +1,29 @@
+Commands (run before and after replacing docker_container.api in 11-api-replace.txt):
+curl.exe -s http://localhost:8081
+curl.exe -s http://localhost:8081
+
+Output:
+=== BEFORE API REPLACEMENT ===
+{
+  "service": "cs454-p3-api-dev",
+  "hostname": "96438aa6b950",
+  "pid": 1,
+  "localCount": 2,
+  "redisCount": 5,
+  "redisHost": "cs454-p3-dev-redis",
+  "redisError": null,
+  "path": "/",
+  "timestamp": "2026-11-29T06:41:10.961Z"
+}
+=== AFTER API REPLACEMENT ===
+{
+  "service": "cs454-p3-api-dev",
+  "hostname": "ffd016353db0",
+  "pid": 1,
+  "localCount": 1,
+  "redisCount": 6,
+  "redisHost": "cs454-p3-dev-redis",
+  "redisError": null,
+  "path": "/",
+  "timestamp": "2026-11-29T06:41:14.001Z"
+}

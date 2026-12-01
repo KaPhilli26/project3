@@ -1,0 +1,43 @@
+Commands:
+curl.exe -s http://localhost:8080
+curl.exe -s http://localhost:8080
+curl.exe -s http://localhost:8080
+docker ps --format "table {{.Names}}\t{{.Image}}\t{{.Ports}}"
+
+Output:
+{
+  "service": "cs454-p3-api-dev",
+  "hostname": "c1d98d9bf963",
+  "pid": 1,
+  "localCount": 1,
+  "redisCount": 1,
+  "redisHost": "cs454-p3-dev-redis",
+  "redisError": null,
+  "path": "/",
+  "timestamp": "2026-11-29T06:39:21.475Z"
+}
+{
+  "service": "cs454-p3-api-dev",
+  "hostname": "c1d98d9bf963",
+  "pid": 1,
+  "localCount": 2,
+  "redisCount": 2,
+  "redisHost": "cs454-p3-dev-redis",
+  "redisError": null,
+  "path": "/",
+  "timestamp": "2026-11-29T06:39:21.483Z"
+}
+{
+  "service": "cs454-p3-api-dev",
+  "hostname": "c1d98d9bf963",
+  "pid": 1,
+  "localCount": 3,
+  "redisCount": 3,
+  "redisHost": "cs454-p3-dev-redis",
+  "redisError": null,
+  "path": "/",
+  "timestamp": "2026-11-29T06:39:21.488Z"
+}
+NAMES                IMAGE          PORTS
+cs454-p3-dev-api     5a8fa7e50af0   0.0.0.0:8080->3000/tcp
+cs454-p3-dev-redis   7f7d30b7fdd0   6379/tcp

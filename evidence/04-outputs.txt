@@ -1,0 +1,9 @@
+Command:
+terraform output
+
+Output:
+api_container_name = "cs454-p3-dev-api"
+api_url = "http://localhost:8080"
+network_name = "cs454-p3-dev-net"
+redis_container_name = "cs454-p3-dev-redis"
+redis_volume_name = "cs454-p3-dev-redis-data"

@@ -1,0 +1,15 @@
+Command:
+curl.exe -s http://localhost:8081
+
+Output:
+{
+  "service": "cs454-p3-api-dev",
+  "hostname": "96438aa6b950",
+  "pid": 1,
+  "localCount": 1,
+  "redisCount": 4,
+  "redisHost": "cs454-p3-dev-redis",
+  "redisError": null,
+  "path": "/",
+  "timestamp": "2026-11-29T06:39:48.323Z"
+}

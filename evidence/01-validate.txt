@@ -1,0 +1,6 @@
+Command:
+terraform validate -no-color
+
+Output:
+Success! The configuration is valid.
+

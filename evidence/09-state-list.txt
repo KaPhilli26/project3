@@ -1,0 +1,10 @@
+Command:
+terraform state list
+
+Output:
+docker_container.api
+docker_container.redis
+docker_image.api
+docker_image.redis
+docker_network.app
+docker_volume.redis_data

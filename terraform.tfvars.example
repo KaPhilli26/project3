@@ -1,0 +1,5 @@
+# Copy to terraform.tfvars (ignored by Git) or pass with -var-file after editing.
+host_port   = 8081
+environment = "dev"
+api_image   = "cs454-project3-api:1.0"
+redis_image = "redis:7-alpine"
